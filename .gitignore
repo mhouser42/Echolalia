@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.env
+resources/data/config/config.json
+logs/
+*.log
+.idea/
+
+echolalia/db/ligotti_metadata_enrichment.py
+echolalia/db/ligotti_upload.py
+echolalia/db/magnus_upload.py
+
+
+resources/data/ligotti/
+resources/data/magnus_transcripts/
