@@ -1,0 +1,40 @@
+{
+  "detailed_help": {
+    "about": "!about - Learn about Echolalia\nThis command provides information about Echolalia.",
+    "setting": "!setting - View the current narrative setting\nDisplays the current setting description for the ongoing narrative.",
+    "editsetting": "!editsetting <new setting> - Change the narrative setting\nUpdates the current narrative setting to the provided description.",
+    "myinfo": "!myinfo - View your complete profile information\nThis command displays all your profile information, including names, biography, pronouns, and fears in one view.",
+    "info": "!info <username> [type] - View profile information for another user\nView information about another user by their Discord username. Optional: Specify type (bio/fears/names/pronouns) to see specific information.",
+    "names": "!names <username> - View names of another user\nDisplays all the names associated with the given username.",
+    "mynames": "!mynames - View your own names\nDisplays all the names associated with your profile.",
+    "addname": "!addname <name> - Add a real name to your profile\nThis command adds a real name to your profile, separate from your Discord username. The first name added becomes your preferred name. You can change this with !prefer. Example: !addname Alice",
+    "removename": "!removename <name> - Remove a name from your profile\nThis command removes a specified name from your list of names. If you remove your only name, your Discord username will be used instead. Example: !removename Alice",
+    "prefer": "!prefer <name> - Set your preferred name\nThis command sets which of your names should be used primarily. If the name isn't in your list, it will be added automatically. Example: !prefer Alice",
+    "pronouns": "!pronouns <subject> <object> <possessive> - Set your pronouns\nThis command sets your preferred pronouns for use in narration. Provide them in subject/object/possessive order. Example: !pronouns she her her",
+    "mybio": "!mybio - View your biography\nThis command displays your current character biography. Use !setbio to change your biography.",
+    "setbio": "!setbio <bio> - Set your character biography\nThis command sets a detailed description of your character. This information is used to provide context for interactions. Example: !setbio A figure who lurks in forgotten places.",
+    "fear_entities": "!fears - List all available fears\nShows all possible fears grouped by their entities.",
+    "myfears": "!myfears - List your current fears\nDisplays all fears currently associated with your character grouped by entity.",
+    "addfear": "!addfear <fear1> [fear2] [fear3] ... - Add fears to your profile\nAdd one or more fears to your profile, separated by spaces. Partial matches are supported.",
+    "removefear": "!removefear <fear1> [fear2] [fear3] ... - Remove fears from your profile\n Remove more then one fears, seperated by spaces.\n Use \"all\" to remove all fears. Supports partial matching.",
+    "remember": "!remember - Ensure you're remembered across restarts\nMarks your profile to be preserved when it/they shuts down or restarts.",
+    "forget": "!forget - Mark yourself to be forgotten on shutdown\nFlags your profile to be deleted the next time the bot shuts down.",
+    "help": "\nNo"
+  },
+  "admin_help": {
+    "setadmin": "!setadmin : <username> [true/false] - Grant or revoke admin privileges\nAllows you to set another user as an admin or remove admin status.",
+    "activate": "!activate [#channel] - Activate the bot in a channel\nActivates the bot in the specified channel or the current channel if none is provided.",
+    "deactivate": "!deactivate [#channel] - Deactivate the bot in a channel\nDeactivates the bot in the specified channel or the current channel if none is provided.",
+    "removechannel": "!removechannel [#channel] - Remove a channel from the bot's watch list\nCompletely removes a channel from the bot's watch list, including any stored settings.",
+    "activechannels": "!activechannels - List all currently active channels\nDisplays a list of all channels where the bot is currently active.",
+    "channels": "!channels - List all accessible channels\nShows all channels the bot can see across all servers.",
+    "as": "!as : <username> <message> - Send a message as another user\nSends a message as if it were from the specified user. The bot will process it accordingly.",
+    "hunger": "!hunger - Display the current global hunger level\nShows the current global hunger level of the bot.",
+    "status": "!status : <username> - Check a user's consumption status\nReports whether the specified user is currently marked as consumed.",
+    "setstatus": "!setstatus : <username> <status> - Set a user's consumption status\nStatus can be: true, false, t, f, consumed (not case sensitive). Updates the user's consumed flag without generating an event.",
+    "creature": "!creature : <username> - Generate a creature for a user\nCreates a custom horror creature tailored to the specified user's fears.",
+    "consume": "!consume : <username> - Consume a user\nInitiates a consumption event targeting the specified user.",
+    "regurgitate": "!regurgitate : <username> - Regurgitate a consumed user\nRestores a previously consumed user, bringing them back to the narrative.",
+    "doppel": "!doppel : <username> - Create or control a user's doppelganger\nCreates a doppelganger for a consumed user, or makes an existing one speak based on recent context."
+  }
+}

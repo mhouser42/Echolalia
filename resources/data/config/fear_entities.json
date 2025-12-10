@@ -1,0 +1,379 @@
+{
+  "The Buried": {
+    "description": "Fear of small spaces, being trapped, and crushed. The terror of being buried alive or having everything crash down around you.",
+    "adjacent": [
+      "The Dark",
+      "The Vast",
+      "The End"
+    ],
+    "category": [
+      "Perceptive"
+    ],
+    "fears": [
+      "claustrophobia",
+      "crushing",
+      "suffocation",
+      "caves",
+      "being-trapped",
+      "buried-alive",
+      "poverty",
+      "homelessness",
+      "drowning"
+    ]
+  },
+  "The Corruption": {
+    "description": "Fear of decay, disease, and filth. The horror of things that crawl and infest. Can manifest through twisted forms of love and companionship.",
+    "adjacent": [
+      "The Web",
+      "The Flesh"
+    ],
+    "category": [
+      "Animalistic"
+    ],
+    "fears": [
+      "disease",
+      "filth",
+      "decay",
+      "infestation",
+      "bugs",
+      "mould",
+      "parasites",
+      "infection",
+      "rot",
+      "plague",
+      "body-dysmorphia",
+      "cancer",
+      "maggots",
+      "flies",
+      "plague"
+    ]
+  },
+  "The Dark": {
+    "description": "Primal fear of darkness and what lurks within it. One of the oldest fears, representing the terror of the unseen.",
+    "adjacent": [
+      "The Eye",
+      "The Buried"
+    ],
+    "category": [
+      "Primal",
+      "Perceptive"
+    ],
+    "fears": [
+      "night",
+      "the-dark",
+      "blindness",
+      "those-things-in-the-woods",
+      "caves",
+      "void",
+      "eclipse",
+      "nyctophobia",
+      "thalassophobia",
+      "home-invasion"
+    ]
+  },
+  "The Desolation": {
+    "description": "Fear of pain and devastating loss. The horror of destruction, especially of potential, and suffering without purpose.",
+    "adjacent": [
+      "The Slaughter"
+    ],
+    "category": [
+      "Primal",
+      "Psychological"
+    ],
+    "fears": [
+      "fire",
+      "burned-alive",
+      "destruction",
+      "pain",
+      "loss",
+      "ruin",
+      "mutilation",
+      "climate-change",
+      "nuclear-war",
+      "rage",
+      "loss-of-faith",
+      "knives",
+      "self-harm"
+    ]
+  },
+  "The End": {
+    "description": "The ultimate fear of death itself. The terror of knowing that everything must eventually end, uncaring and unstoppable.",
+    "adjacent": [
+      "The Buried",
+      "The Lonely",
+      "The Extinction"
+    ],
+    "category": [
+      "Primal",
+      "Existential"
+    ],
+    "fears": [
+      "death",
+      "heart-attack",
+      "mortality",
+      "loss",
+      "graves",
+      "oblivion",
+      "bones",
+      "dementia",
+      "silence",
+      "stillbirth",
+      "cancer",
+      "grief",
+      "flies",
+      "maggots"
+    ]
+  },
+  "The Extinction": {
+    "description": "Fear of catastrophic change and humanity's self-destruction. Terror of what humans might become or what might replace us.",
+    "adjacent": [
+      "The End"
+    ],
+    "category": [
+      "Existential"
+    ],
+    "fears": [
+      "societal-collapse",
+      "climate-change",
+      "nuclear-war",
+      "machines",
+      "uncertain-future",
+      "change",
+      "plague",
+      "annihilation",
+      "ECHOLALIA",
+      "aliens",
+      "doppelgangers",
+      "mass-suffering",
+      "being-replaced"
+    ]
+  },
+  "The Eye": {
+    "description": "Fear of being watched and having secrets exposed. The terror of being known completely, and the destructive drive to know at any cost.",
+    "adjacent": [
+      "The Web",
+      "The Dark",
+      "The Stranger",
+      "The Vast"
+    ],
+    "category": [
+      "Perceptive"
+    ],
+    "fears": [
+      "being-watched",
+      "knowledge",
+      "blindness",
+      "secrets",
+      "exposed-as-fraud",
+      "judgment",
+      "paranoia",
+      "ECHOLALIA",
+      "hallucinations",
+      "guilt"
+    ]
+  },
+  "The Flesh": {
+    "description": "Born from the fear of being meat. The horror of body horror and the realization that we are simply animated meat and bones.",
+    "adjacent": [
+      "The Corruption",
+      "The Hunt"
+    ],
+    "category": [
+      "Animalistic"
+    ],
+    "fears": [
+      "mutilation",
+      "amputation",
+      "heart-attack",
+      "hospitals",
+      "meat",
+      "blood",
+      "needles",
+      "bones",
+      "cannibalism",
+      "body-horror",
+      "change",
+      "body-dysmorphia",
+      "slaughter-houses",
+      "teeth",
+      "surgery",
+      "gore",
+      "blindness"
+    ]
+  },
+  "The Hunt": {
+    "description": "Primal fear of being prey. The terror of being chased and hunted, drawing from our deepest animal instincts.",
+    "adjacent": [
+      "The Flesh",
+      "The Slaughter"
+    ],
+    "category": [
+      "Primal",
+      "Animalistic"
+    ],
+    "fears": [
+      "blood",
+      "violence",
+      "being-hunted",
+      "police",
+      "dogs",
+      "snakes",
+      "paranoia",
+      "mazes",
+      "rage",
+      "guns",
+      "entrapment",
+      "stalkers",
+      "getting-lost",
+      "home-invasion",
+      "serial-killers"
+    ]
+  },
+  "The Lonely": {
+    "description": "Fear of isolation and being completely alone. The terror of disconnection from humanity and society.",
+    "adjacent": [
+      "The Vast",
+      "The End"
+    ],
+    "category": [
+      "Existential"
+    ],
+    "fears": [
+      "isolation",
+      "silence",
+      "abandonment",
+      "fog",
+      "loss",
+      "ECHOLALIA",
+      "void",
+      "alienation",
+      "rejection",
+      "self-harm",
+      "getting-lost",
+      "neglect",
+      "grief"
+    ]
+  },
+  "The Slaughter": {
+    "description": "Fear of senseless violence and chaos. The terror of sudden, unpredictable brutality without reason or warning.",
+    "adjacent": [
+      "The Hunt",
+      "The Desolation"
+    ],
+    "category": [
+      "Psychological"
+    ],
+    "fears": [
+      "war",
+      "rage",
+      "violence",
+      "guns",
+      "serial-killers",
+      "nuclear war",
+      "blood",
+      "apocalypse",
+      "body-horror",
+      "annihilation",
+      "gore",
+      "knives",
+      "slaughter-houses",
+      "police"
+    ]
+  },
+  "The Spiral": {
+    "description": "Fear of madness and unreality. The terror that your mind and senses are lying to you, that reality itself is wrong. Manifests in spirals, fractals, and distortions.",
+    "adjacent": [
+      "The Web"
+    ],
+    "category": [
+      "Psychological"
+    ],
+    "fears": [
+      "madness",
+      "altered-mental-state",
+      "lies",
+      "paranoia",
+      "trypophobia",
+      "hallucinations",
+      "psychosis",
+      "mazes",
+      "dementia",
+      "change",
+      "manipulation",
+      "gaslighting",
+      "getting-lost"
+    ]
+  },
+  "The Stranger": {
+    "description": "Fear of the unknown and the uncanny. The creeping horror that something is deeply wrong with what appears human but isn't quite right.",
+    "adjacent": [
+      "The Eye"
+    ],
+    "category": [
+      "Psychological"
+    ],
+    "fears": [
+      "dolls",
+      "puppets",
+      "identity-theft",
+      "mannequins",
+      "masks",
+      "clowns",
+      "impostors",
+      "ECHOLALIA",
+      "paranoia",
+      "aliens",
+      "the-uncanny",
+      "home-invasion",
+      "being-replaced"
+    ]
+  },
+  "The Vast": {
+    "description": "Fear of infinite space and insignificance. Terror of heights, falling, and being lost in endless expanses including sky, space, and deep water.",
+    "adjacent": [
+      "The Eye",
+      "The Buried",
+      "The Lonely"
+    ],
+    "category": [
+      "Perceptive"
+    ],
+    "fears": [
+      "agoraphobia",
+      "heights",
+      "falling",
+      "ocean",
+      "airplanes",
+      "vertigo",
+      "void",
+      "insignificance",
+      "thalassophobia",
+      "drowning"
+    ]
+  },
+  "The Web": {
+    "description": "Fear of being manipulated and controlled, especially without knowing it. Fear of being trapped or forced against your will. Also encompasses arachnophobia.",
+    "adjacent": [
+      "The Spiral",
+      "The Corruption",
+      "The Eye"
+    ],
+    "category": [
+      "Psychological"
+    ],
+    "fears": [
+      "manipulation",
+      "addiction",
+      "secrets",
+      "gaslighting",
+      "puppets",
+      "spiders",
+      "entrapment",
+      "paranoia",
+      "mazes",
+      "impostors",
+      "puppets",
+      "guilt"
+    ]
+  }
+}

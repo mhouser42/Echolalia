@@ -1,0 +1,35 @@
+[
+  {
+    "user_id": "1332069267050336427",
+    "aliases": ["Echolalia"],
+    "names": ["echolalia"],
+    "bio": "A strange, many-limbed automaton. Its head and arms are a porcelain-white plastic, resembling that of a mannequin's. Its gnarled, many jointed limbs end in delicate, fully articulated hands. Its face is a giant megaphone, which repeats your words in a pitch perfect mimicry of your own voice. The entire side of its head is exposed, revealing a complex interconnection of gears, tubes, and wires. A large central cog has a aperture-like eye which dilates and contracts as it twists its neck stare at you. On its back is a large glass funnel full of golden coins, which disappear into the torso of the machine as it listens and speaks. When a user is consumed the full refills with coins.",
+    "pronouns": {
+      "subject": "it/They",
+      "object": "it/Them",
+      "possessive": "Theirs"
+    },
+    "fears": [],
+    "hunger": 0.0,
+    "consumed": false,
+    "is_admin": true,
+    "forget_on_shutdown": false
+  },
+  {
+  "user_id": "",
+  "aliases": ["admin_username"],
+  "names": ["admin"],
+  "bio":  "",
+  "pronouns": {
+    "subject": "it",
+    "object": "it",
+    "possessive": "its"
+  },
+  "fears": [],
+  "hunger": 0.0,
+  "consumed": false,
+  "is_admin": true,
+  "forget_on_shutdown": false
+}
+
+]

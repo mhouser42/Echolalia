@@ -1,0 +1,53 @@
+{
+  "mongo_connection": "mongodb://localhost:27017/echolalia_db",
+  "log_level": "INFO",
+  "command_prefix": "!",
+  "channel_settings": {},
+  "discord_rate_limit": 1.0,
+  "api_rate_limit": 3.0,
+  "typing_timeout": 10,
+  "max_batch_wait": 30,
+  "remember_users_by_default": true,
+  "llm": {
+    "provider": "mistral",
+    "model": "mistral-medium-2505",
+    "api_url": "",
+    "proxy_key_name": "MISTRAL",
+    "max_tokens": 1500,
+    "temperature": 0.85,
+    "top_p": 0.99,
+    "top_k": 0.25,
+    "max_response_length": 750,
+    "additional_params": {}
+  },
+  "use_img": false,
+  "img": {
+    "provider": "mistral",
+    "model": "mistral-medium-2505",
+    "api_url": "",
+    "proxy_key_name": "MISTRAL_IMG",
+    "width": 768,
+    "height": 1024,
+    "steps": 20,
+    "cfg_scale": 7.0,
+    "sampler_name": "Default",
+    "batch_size": 1,
+    "additional_params": {}
+  },
+  "use_langgraph": true,
+  "logging": {
+    "": "INFO",
+    "NarratorBot": "INFO",
+    "Commands": "INFO",
+    "LLMClient": "INFO",
+    "ImgClient": "INFO",
+    "Main": "INFO",
+    "MongoDB": "INFO",
+    "LangGraphHandler": "INFO"
+  },
+  "initial_channels": [],
+  "send_startup_message": true,
+  "send_shutdown_message": true,
+  "active_channels": [],
+  "global_hunger": 0.0
+}

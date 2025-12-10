@@ -1,0 +1,1960 @@
+[{
+  "_id": {
+    "$oid": "681249705e54d598f14735fc"
+  },
+  "name": "claustrophobia",
+  "fear_entity": "The Buried",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f14735fd"
+  },
+  "name": "crushing",
+  "fear_entity": "The Buried",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f14735fe"
+  },
+  "name": "suffocation",
+  "fear_entity": "The Buried",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f14735ff"
+  },
+  "name": "caves",
+  "fear_entity": "The Dark",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473600"
+  },
+  "name": "being-trapped",
+  "fear_entity": "The Buried",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473601"
+  },
+  "name": "buried-alive",
+  "fear_entity": "The Buried",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473602"
+  },
+  "name": "poverty",
+  "fear_entity": "The Buried",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473603"
+  },
+  "name": "homelessness",
+  "fear_entity": "The Buried",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473604"
+  },
+  "name": "drowning",
+  "fear_entity": "The Vast",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473605"
+  },
+  "name": "disease",
+  "fear_entity": "The Corruption",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473606"
+  },
+  "name": "filth",
+  "fear_entity": "The Corruption",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473607"
+  },
+  "name": "decay",
+  "fear_entity": "The Corruption",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473608"
+  },
+  "name": "infestation",
+  "fear_entity": "The Corruption",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473609"
+  },
+  "name": "bugs",
+  "fear_entity": "The Corruption",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147360a"
+  },
+  "name": "mould",
+  "fear_entity": "The Corruption",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147360b"
+  },
+  "name": "parasites",
+  "fear_entity": "The Corruption",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147360c"
+  },
+  "name": "infection",
+  "fear_entity": "The Corruption",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147360d"
+  },
+  "name": "rot",
+  "fear_entity": "The Corruption",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147360e"
+  },
+  "name": "plague",
+  "fear_entity": "The Extinction",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147360f"
+  },
+  "name": "body-dysmorphia",
+  "fear_entity": "The Flesh",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473610"
+  },
+  "name": "cancer",
+  "fear_entity": "The End",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473611"
+  },
+  "name": "maggots",
+  "fear_entity": "The End",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473612"
+  },
+  "name": "flies",
+  "fear_entity": "The End",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473613"
+  },
+  "name": "night",
+  "fear_entity": "The Dark",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473614"
+  },
+  "name": "the-dark",
+  "fear_entity": "The Dark",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473615"
+  },
+  "name": "blindness",
+  "fear_entity": "The Flesh",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473616"
+  },
+  "name": "those-things-in-the-woods",
+  "fear_entity": "The Dark",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473617"
+  },
+  "name": "void",
+  "fear_entity": "The Vast",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473618"
+  },
+  "name": "eclipse",
+  "fear_entity": "The Dark",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473619"
+  },
+  "name": "thalassophobia",
+  "fear_entity": "The Vast",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147361a"
+  },
+  "name": "home-invasion",
+  "fear_entity": "The Stranger",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147361b"
+  },
+  "name": "fire",
+  "fear_entity": "The Desolation",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147361c"
+  },
+  "name": "burned-alive",
+  "fear_entity": "The Desolation",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147361d"
+  },
+  "name": "destruction",
+  "fear_entity": "The Desolation",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147361e"
+  },
+  "name": "pain",
+  "fear_entity": "The Desolation",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147361f"
+  },
+  "name": "loss",
+  "fear_entity": "The Lonely",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473620"
+  },
+  "name": "ruin",
+  "fear_entity": "The Desolation",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473621"
+  },
+  "name": "mutilation",
+  "fear_entity": "The Flesh",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473622"
+  },
+  "name": "climate-change",
+  "fear_entity": "The Extinction",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473623"
+  },
+  "name": "nuclear-war",
+  "fear_entity": "The Slaughter",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473624"
+  },
+  "name": "rage",
+  "fear_entity": "The Slaughter",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473625"
+  },
+  "name": "loss-of-faith",
+  "fear_entity": "The Desolation",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473626"
+  },
+  "name": "knives",
+  "fear_entity": "The Slaughter",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473627"
+  },
+  "name": "self-harm",
+  "fear_entity": "The Lonely",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473628"
+  },
+  "name": "death",
+  "fear_entity": "The End",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473629"
+  },
+  "name": "heart-attack",
+  "fear_entity": "The Flesh",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147362a"
+  },
+  "name": "mortality",
+  "fear_entity": "The End",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147362b"
+  },
+  "name": "oblivion",
+  "fear_entity": "The End",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147362c"
+  },
+  "name": "bones",
+  "fear_entity": "The Flesh",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147362d"
+  },
+  "name": "dementia",
+  "fear_entity": "The Spiral",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147362e"
+  },
+  "name": "silence",
+  "fear_entity": "The Lonely",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147362f"
+  },
+  "name": "stillbirth",
+  "fear_entity": "The End",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473630"
+  },
+  "name": "grief",
+  "fear_entity": "The Lonely",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473631"
+  },
+  "name": "societal-collapse",
+  "fear_entity": "The Extinction",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473632"
+  },
+  "name": "machines",
+  "fear_entity": "The Extinction",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473633"
+  },
+  "name": "uncertain-future",
+  "fear_entity": "The Extinction",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473634"
+  },
+  "name": "change",
+  "fear_entity": "The Spiral",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473635"
+  },
+  "name": "annihilation",
+  "fear_entity": "The Slaughter",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473636"
+  },
+  "name": "echolalia",
+  "fear_entity": "The Stranger",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473637"
+  },
+  "name": "aliens",
+  "fear_entity": "The Stranger",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473638"
+  },
+  "name": "doppelgangers",
+  "fear_entity": "The Extinction",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473639"
+  },
+  "name": "mass-suffering",
+  "fear_entity": "The Extinction",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147363a"
+  },
+  "name": "being-replaced",
+  "fear_entity": "The Stranger",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147363b"
+  },
+  "name": "being-watched",
+  "fear_entity": "The Eye",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147363c"
+  },
+  "name": "knowledge",
+  "fear_entity": "The Eye",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147363d"
+  },
+  "name": "secrets",
+  "fear_entity": "The Web",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147363e"
+  },
+  "name": "exposed-as-fraud",
+  "fear_entity": "The Eye",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147363f"
+  },
+  "name": "judgment",
+  "fear_entity": "The Eye",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473640"
+  },
+  "name": "paranoia",
+  "fear_entity": "The Web",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473641"
+  },
+  "name": "hallucinations",
+  "fear_entity": "The Spiral",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473642"
+  },
+  "name": "guilt",
+  "fear_entity": "The Web",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473643"
+  },
+  "name": "amputation",
+  "fear_entity": "The Flesh",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473644"
+  },
+  "name": "hospitals",
+  "fear_entity": "The Flesh",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473645"
+  },
+  "name": "meat",
+  "fear_entity": "The Flesh",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473646"
+  },
+  "name": "blood",
+  "fear_entity": "The Slaughter",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473647"
+  },
+  "name": "needles",
+  "fear_entity": "The Flesh",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473648"
+  },
+  "name": "cannibalism",
+  "fear_entity": "The Flesh",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473649"
+  },
+  "name": "body-horror",
+  "fear_entity": "The Slaughter",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147364a"
+  },
+  "name": "slaughter-houses",
+  "fear_entity": "The Slaughter",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147364b"
+  },
+  "name": "teeth",
+  "fear_entity": "The Flesh",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147364c"
+  },
+  "name": "surgery",
+  "fear_entity": "The Flesh",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147364d"
+  },
+  "name": "gore",
+  "fear_entity": "The Slaughter",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147364e"
+  },
+  "name": "violence",
+  "fear_entity": "The Slaughter",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147364f"
+  },
+  "name": "being-hunted",
+  "fear_entity": "The Hunt",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473650"
+  },
+  "name": "police",
+  "fear_entity": "The Slaughter",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473651"
+  },
+  "name": "dogs",
+  "fear_entity": "The Hunt",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473652"
+  },
+  "name": "snakes",
+  "fear_entity": "The Hunt",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473653"
+  },
+  "name": "mazes",
+  "fear_entity": "The Web",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473654"
+  },
+  "name": "guns",
+  "fear_entity": "The Slaughter",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473655"
+  },
+  "name": "entrapment",
+  "fear_entity": "The Web",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473656"
+  },
+  "name": "stalkers",
+  "fear_entity": "The Hunt",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473657"
+  },
+  "name": "getting-lost",
+  "fear_entity": "The Spiral",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473658"
+  },
+  "name": "serial-killers",
+  "fear_entity": "The Slaughter",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473659"
+  },
+  "name": "isolation",
+  "fear_entity": "The Lonely",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147365a"
+  },
+  "name": "abandonment",
+  "fear_entity": "The Lonely",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147365b"
+  },
+  "name": "fog",
+  "fear_entity": "The Lonely",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147365c"
+  },
+  "name": "alienation",
+  "fear_entity": "The Lonely",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147365d"
+  },
+  "name": "rejection",
+  "fear_entity": "The Lonely",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147365e"
+  },
+  "name": "neglect",
+  "fear_entity": "The Lonely",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147365f"
+  },
+  "name": "war",
+  "fear_entity": "The Slaughter",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473660"
+  },
+  "name": "apocalypse",
+  "fear_entity": "The Slaughter",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473661"
+  },
+  "name": "madness",
+  "fear_entity": "The Spiral",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473662"
+  },
+  "name": "altered-mental-state",
+  "fear_entity": "The Spiral",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473663"
+  },
+  "name": "lies",
+  "fear_entity": "The Spiral",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473664"
+  },
+  "name": "trypophobia",
+  "fear_entity": "The Spiral",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473665"
+  },
+  "name": "psychosis",
+  "fear_entity": "The Spiral",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473666"
+  },
+  "name": "manipulation",
+  "fear_entity": "The Web",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473667"
+  },
+  "name": "gaslighting",
+  "fear_entity": "The Web",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473668"
+  },
+  "name": "dolls",
+  "fear_entity": "The Stranger",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473669"
+  },
+  "name": "puppets",
+  "fear_entity": "The Web",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147366a"
+  },
+  "name": "identity-theft",
+  "fear_entity": "The Stranger",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147366b"
+  },
+  "name": "mannequins",
+  "fear_entity": "The Stranger",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147366c"
+  },
+  "name": "masks",
+  "fear_entity": "The Stranger",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147366d"
+  },
+  "name": "clowns",
+  "fear_entity": "The Stranger",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147366e"
+  },
+  "name": "impostors",
+  "fear_entity": "The Web",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f147366f"
+  },
+  "name": "the-uncanny",
+  "fear_entity": "The Stranger",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473670"
+  },
+  "name": "agoraphobia",
+  "fear_entity": "The Vast",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473671"
+  },
+  "name": "heights",
+  "fear_entity": "The Vast",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473672"
+  },
+  "name": "falling",
+  "fear_entity": "The Vast",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473673"
+  },
+  "name": "ocean",
+  "fear_entity": "The Vast",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473674"
+  },
+  "name": "airplanes",
+  "fear_entity": "The Vast",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473675"
+  },
+  "name": "vertigo",
+  "fear_entity": "The Vast",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473676"
+  },
+  "name": "insignificance",
+  "fear_entity": "The Vast",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473677"
+  },
+  "name": "addiction",
+  "fear_entity": "The Web",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249705e54d598f1473678"
+  },
+  "name": "spiders",
+  "fear_entity": "The Web",
+  "from_config": true
+},
+{
+  "_id": {
+    "$oid": "681249715e54d598f14736a1"
+  },
+  "name": "coffins",
+  "filename": "2016-03-25-002.md",
+  "episode_number": "002",
+  "episode_title": "Do Not Open",
+  "fear_entity": "The Buried"
+},
+{
+  "_id": {
+    "$oid": "681249715e54d598f147370a"
+  },
+  "name": "teeth",
+  "filename": "2016-04-01-005.md",
+  "episode_number": "005",
+  "episode_title": "Thrown Away",
+  "fear_entity": "The Stranger"
+},
+{
+  "_id": {
+    "$oid": "681249715e54d598f147370b"
+  },
+  "name": "dolls",
+  "filename": "2016-04-01-005.md",
+  "episode_number": "005",
+  "episode_title": "Thrown Away",
+  "fear_entity": "The Stranger"
+},
+{
+  "_id": {
+    "$oid": "681249715e54d598f147373e"
+  },
+  "name": "war",
+  "filename": "2016-04-06-007.md",
+  "episode_number": "007",
+  "episode_title": "The Piper",
+  "fear_entity": "The Slaughter"
+},
+{
+  "_id": {
+    "$oid": "681249715e54d598f147375e"
+  },
+  "name": "psychosis",
+  "filename": "2016-04-08-008.md",
+  "episode_number": "008",
+  "episode_title": "Burned Out",
+  "fear_entity": "The Web"
+},
+{
+  "_id": {
+    "$oid": "681249715e54d598f147378b"
+  },
+  "name": "darkness",
+  "filename": "2016-04-10-009.md",
+  "episode_number": "009",
+  "episode_title": "A Father's Love",
+  "fear_entity": "The Dark"
+},
+{
+  "_id": {
+    "$oid": "681249715e54d598f14737f4"
+  },
+  "name": "fire",
+  "filename": "2016-04-17-012.md",
+  "episode_number": "012",
+  "episode_title": "First Aid",
+  "fear_entity": "The Desolation"
+},
+{
+  "_id": {
+    "$oid": "681249715e54d598f1473819"
+  },
+  "name": "getting-lost",
+  "filename": "2016-04-20-013.md",
+  "episode_number": "013",
+  "episode_title": "Alone",
+  "fear_entity": "The Lonely"
+},
+{
+  "_id": {
+    "$oid": "681249715e54d598f1473866"
+  },
+  "name": "getting-lost",
+  "filename": "2016-04-27-015.md",
+  "episode_number": "015",
+  "episode_title": "Lost Johns' Cave",
+  "fear_entity": "The Buried"
+},
+{
+  "_id": {
+    "$oid": "681249715e54d598f1473867"
+  },
+  "name": "drowning",
+  "filename": "2016-04-27-015.md",
+  "episode_number": "015",
+  "episode_title": "Lost Johns' Cave",
+  "fear_entity": "The Buried"
+},
+{
+  "_id": {
+    "$oid": "681249715e54d598f1473868"
+  },
+  "name": "claustrophobia",
+  "filename": "2016-04-27-015.md",
+  "episode_number": "015",
+  "episode_title": "Lost Johns' Cave",
+  "fear_entity": "The Buried"
+},
+{
+  "_id": {
+    "$oid": "681249715e54d598f1473869"
+  },
+  "name": "caves",
+  "filename": "2016-04-27-015.md",
+  "episode_number": "015",
+  "episode_title": "Lost Johns' Cave",
+  "fear_entity": "The Buried"
+},
+{
+  "_id": {
+    "$oid": "681249715e54d598f147386a"
+  },
+  "name": "darkness",
+  "filename": "2016-04-27-015.md",
+  "episode_number": "015",
+  "episode_title": "Lost Johns' Cave",
+  "fear_entity": "The Buried"
+},
+{
+  "_id": {
+    "$oid": "681249715e54d598f14738d9"
+  },
+  "name": "decay",
+  "filename": "2016-05-11-018.md",
+  "episode_number": "018",
+  "episode_title": "The Man Upstairs",
+  "fear_entity": "The Flesh"
+},
+{
+  "_id": {
+    "$oid": "681249715e54d598f14738da"
+  },
+  "name": "meat",
+  "filename": "2016-05-11-018.md",
+  "episode_number": "018",
+  "episode_title": "The Man Upstairs",
+  "fear_entity": "The Flesh"
+},
+{
+  "_id": {
+    "$oid": "681249715e54d598f14738f5"
+  },
+  "name": "alcohol",
+  "filename": "2016-05-18-019.md",
+  "episode_number": "019",
+  "episode_title": "Confession",
+  "fear_entity": "The Spiral"
+},
+{
+  "_id": {
+    "$oid": "681249715e54d598f147393a"
+  },
+  "name": "falling",
+  "filename": "2016-06-01-021.md",
+  "episode_number": "021",
+  "episode_title": "Freefall",
+  "fear_entity": "The Vast"
+},
+{
+  "_id": {
+    "$oid": "681249715e54d598f1473956"
+  },
+  "name": "darkness",
+  "filename": "2016-06-08-022.md",
+  "episode_number": "022",
+  "episode_title": "Colony",
+  "fear_entity": "The Corruption"
+},
+{
+  "_id": {
+    "$oid": "681249715e54d598f147399a"
+  },
+  "name": "dolls",
+  "filename": "2016-06-22-024.md",
+  "episode_number": "024",
+  "episode_title": "Strange Music",
+  "fear_entity": "The Stranger"
+},
+{
+  "_id": {
+    "$oid": "681249715e54d598f147399b"
+  },
+  "name": "clowns",
+  "filename": "2016-06-22-024.md",
+  "episode_number": "024",
+  "episode_title": "Strange Music",
+  "fear_entity": "The Stranger"
+},
+{
+  "_id": {
+    "$oid": "681249715e54d598f14739c8"
+  },
+  "name": "darkness",
+  "filename": "2016-06-29-025.md",
+  "episode_number": "025",
+  "episode_title": "Growing Dark",
+  "fear_entity": "The Dark"
+},
+{
+  "_id": {
+    "$oid": "681249715e54d598f1473a2e"
+  },
+  "name": "ghosts",
+  "filename": "2016-07-20-028.md",
+  "episode_number": "028",
+  "episode_title": "Skintight",
+  "fear_entity": "The Stranger"
+},
+{
+  "_id": {
+    "$oid": "681249715e54d598f1473a57"
+  },
+  "name": "death",
+  "filename": "2016-07-27-029.md",
+  "episode_number": "029",
+  "episode_title": "Cheating Death",
+  "fear_entity": "The End"
+},
+{
+  "_id": {
+    "$oid": "681249715e54d598f1473a77"
+  },
+  "name": "meat",
+  "filename": "2016-08-03-030.md",
+  "episode_number": "030",
+  "episode_title": "Killing Floor",
+  "fear_entity": "The Flesh"
+},
+{
+  "_id": {
+    "$oid": "681249715e54d598f1473aee"
+  },
+  "name": "teeth",
+  "filename": "2016-08-31-034.md",
+  "episode_number": "034",
+  "episode_title": "Anatomy Class",
+  "fear_entity": "The Stranger"
+},
+{
+  "_id": {
+    "$oid": "681249715e54d598f1473b47"
+  },
+  "name": "disease",
+  "filename": "2016-09-14-036.md",
+  "episode_number": "036",
+  "episode_title": "Taken Ill",
+  "fear_entity": "The Corruption"
+},
+{
+  "_id": {
+    "$oid": "681249715e54d598f1473b74"
+  },
+  "name": "fire",
+  "filename": "2016-09-21-037.md",
+  "episode_number": "037",
+  "episode_title": "Burnt Offering",
+  "fear_entity": "The Desolation"
+},
+{
+  "_id": {
+    "$oid": "681249715e54d598f1473bbb"
+  },
+  "name": "worms",
+  "filename": "2016-10-05-039.md",
+  "episode_number": "039",
+  "episode_title": "Infestation",
+  "fear_entity": "The Corruption"
+},
+{
+  "_id": {
+    "$oid": "681249715e54d598f1473bfb"
+  },
+  "name": "paranoia",
+  "filename": "2016-11-30-041.md",
+  "episode_number": "041",
+  "episode_title": "Too Deep",
+  "fear_entity": "The Stranger"
+},
+{
+  "_id": {
+    "$oid": "681249715e54d598f1473bfc"
+  },
+  "name": "getting-lost",
+  "filename": "2016-11-30-041.md",
+  "episode_number": "041",
+  "episode_title": "Too Deep",
+  "fear_entity": "The Stranger"
+},
+{
+  "_id": {
+    "$oid": "681249715e54d598f1473c3b"
+  },
+  "name": "fire",
+  "filename": "2016-12-14-043.md",
+  "episode_number": "043",
+  "episode_title": "Section 31",
+  "fear_entity": "The Desolation"
+},
+{
+  "_id": {
+    "$oid": "681249715e54d598f1473c56"
+  },
+  "name": "clowns",
+  "filename": "2016-12-21-044.md",
+  "episode_number": "044",
+  "episode_title": "Tightrope",
+  "fear_entity": "The Stranger"
+},
+{
+  "_id": {
+    "$oid": "681249715e54d598f1473c7d"
+  },
+  "name": "blood",
+  "filename": "2016-12-28-045.md",
+  "episode_number": "045",
+  "episode_title": "Blood Bag",
+  "fear_entity": "The Corruption"
+},
+{
+  "_id": {
+    "$oid": "681249715e54d598f1473c7e"
+  },
+  "name": "medical",
+  "filename": "2016-12-28-045.md",
+  "episode_number": "045",
+  "episode_title": "Blood Bag",
+  "fear_entity": "The Corruption"
+},
+{
+  "_id": {
+    "$oid": "681249725e54d598f1473d14"
+  },
+  "name": "claustrophobia",
+  "filename": "2017-02-01-050.md",
+  "episode_number": "050",
+  "episode_title": "Foundations",
+  "fear_entity": "The Eye"
+},
+{
+  "_id": {
+    "$oid": "681249725e54d598f1473d52"
+  },
+  "name": "darkness",
+  "filename": "2017-02-15-052.md",
+  "episode_number": "052",
+  "episode_title": "Exceptional Risk",
+  "fear_entity": "The Dark"
+},
+{
+  "_id": {
+    "$oid": "681249725e54d598f1473d92"
+  },
+  "name": "taxidermy",
+  "filename": "2017-03-01-054.md",
+  "episode_number": "054",
+  "episode_title": "Still Life",
+  "fear_entity": "The Stranger"
+},
+{
+  "_id": {
+    "$oid": "681249725e54d598f1473e08"
+  },
+  "name": "cannibalism",
+  "filename": "2017-03-29-058.md",
+  "episode_number": "058",
+  "episode_title": "Trail Rations",
+  "fear_entity": "The Flesh"
+},
+{
+  "_id": {
+    "$oid": "681249725e54d598f1473f18"
+  },
+  "name": "fire",
+  "filename": "2017-05-31-067.md",
+  "episode_number": "067",
+  "episode_title": "Burning Desire",
+  "fear_entity": "The Desolation"
+},
+{
+  "_id": {
+    "$oid": "681249725e54d598f1473f19"
+  },
+  "name": "mutilation",
+  "filename": "2017-05-31-067.md",
+  "episode_number": "067",
+  "episode_title": "Burning Desire",
+  "fear_entity": "The Desolation"
+},
+{
+  "_id": {
+    "$oid": "681249725e54d598f1473f3f"
+  },
+  "name": "disease",
+  "filename": "2017-06-07-068.md",
+  "episode_number": "068",
+  "episode_title": "The Tale of a Field Hospital",
+  "fear_entity": "The Corruption"
+},
+{
+  "_id": {
+    "$oid": "681249725e54d598f1473f9c"
+  },
+  "name": "public-transit",
+  "filename": "2017-06-28-071.md",
+  "episode_number": "071",
+  "episode_title": "Underground",
+  "fear_entity": "The Buried"
+},
+{
+  "_id": {
+    "$oid": "681249725e54d598f1473f9d"
+  },
+  "name": "claustrophobia",
+  "filename": "2017-06-28-071.md",
+  "episode_number": "071",
+  "episode_title": "Underground",
+  "fear_entity": "The Buried"
+},
+{
+  "_id": {
+    "$oid": "681249725e54d598f1473fbd"
+  },
+  "name": "mutilation",
+  "filename": "2017-07-06-072.md",
+  "episode_number": "072",
+  "episode_title": "Takeaway",
+  "fear_entity": "The Flesh"
+},
+{
+  "_id": {
+    "$oid": "681249725e54d598f1473fbe"
+  },
+  "name": "cannibalism",
+  "filename": "2017-07-06-072.md",
+  "episode_number": "072",
+  "episode_title": "Takeaway",
+  "fear_entity": "The Flesh"
+},
+{
+  "_id": {
+    "$oid": "681249725e54d598f1473fe6"
+  },
+  "name": "darkness",
+  "filename": "2017-07-12-073.md",
+  "episode_number": "073",
+  "episode_title": "Police Lights",
+  "fear_entity": "The Dark"
+},
+{
+  "_id": {
+    "$oid": "681249725e54d598f1474027"
+  },
+  "name": "heights",
+  "filename": "2017-07-26-075.md",
+  "episode_number": "075",
+  "episode_title": "A Long Way Down",
+  "fear_entity": "The Vast"
+},
+{
+  "_id": {
+    "$oid": "681249725e54d598f14740b9"
+  },
+  "name": "paranoia",
+  "filename": "2017-08-23-079.md",
+  "episode_number": "079",
+  "episode_title": "Hide and Seek",
+  "fear_entity": "The Eye"
+},
+{
+  "_id": {
+    "$oid": "681249725e54d598f14740ba"
+  },
+  "name": "getting-lost",
+  "filename": "2017-08-23-079.md",
+  "episode_number": "079",
+  "episode_title": "Hide and Seek",
+  "fear_entity": "The Eye"
+},
+{
+  "_id": {
+    "$oid": "681249725e54d598f147411a"
+  },
+  "name": "dolls",
+  "filename": "2017-12-06-083.md",
+  "episode_number": "083",
+  "episode_title": "Drawing a Blank",
+  "fear_entity": "The Stranger"
+},
+{
+  "_id": {
+    "$oid": "681249725e54d598f147411b"
+  },
+  "name": "mannequins",
+  "filename": "2017-12-06-083.md",
+  "episode_number": "083",
+  "episode_title": "Drawing a Blank",
+  "fear_entity": "The Stranger"
+},
+{
+  "_id": {
+    "$oid": "681249735e54d598f1474171"
+  },
+  "name": "darkness",
+  "filename": "2017-12-27-086.md",
+  "episode_number": "086",
+  "episode_title": "Tucked In",
+  "fear_entity": "The Dark"
+},
+{
+  "_id": {
+    "$oid": "681249735e54d598f14741a4"
+  },
+  "name": "dolls",
+  "filename": "2018-01-03-087.md",
+  "episode_number": "087",
+  "episode_title": "The Uncanny Valley",
+  "fear_entity": "The Stranger"
+},
+{
+  "_id": {
+    "$oid": "681249735e54d598f14741a5"
+  },
+  "name": "mannequins",
+  "filename": "2018-01-03-087.md",
+  "episode_number": "087",
+  "episode_title": "The Uncanny Valley",
+  "fear_entity": "The Stranger"
+},
+{
+  "_id": {
+    "$oid": "681249735e54d598f147424c"
+  },
+  "name": "blackmail",
+  "filename": "2018-02-07-092.md",
+  "episode_number": "092",
+  "episode_title": "Nothing Beside Remains",
+  "fear_entity": "The Eye"
+},
+{
+  "_id": {
+    "$oid": "681249735e54d598f147424d"
+  },
+  "name": "manipulation",
+  "filename": "2018-02-07-092.md",
+  "episode_number": "092",
+  "episode_title": "Nothing Beside Remains",
+  "fear_entity": "The Eye"
+},
+{
+  "_id": {
+    "$oid": "681249735e54d598f14742ce"
+  },
+  "filename": "2018-02-28-095.md",
+  "name": "war",
+  "episode_number": "095",
+  "episode_title": "Absent Without Leave",
+  "fear_entity": "The Slaughter"
+},
+{
+  "_id": {
+    "$oid": "681249735e54d598f147434e"
+  },
+  "filename": "2018-03-28-099.md",
+  "name": "suffocation",
+  "episode_number": "099",
+  "episode_title": "Dust to Dust",
+  "fear_entity": "The Buried"
+},
+{
+  "_id": {
+    "$oid": "681249735e54d598f14743b3"
+  },
+  "name": "kidnapping",
+  "filename": "2018-05-16-101.md",
+  "episode_number": "101",
+  "episode_title": "Another Twist",
+  "fear_entity": "The Stranger"
+},
+{
+  "_id": {
+    "$oid": "681249735e54d598f147441b"
+  },
+  "filename": "2018-05-30-103.md",
+  "name": "meat",
+  "episode_number": "103",
+  "episode_title": "Cruelty Free",
+  "fear_entity": "The Flesh"
+},
+{
+  "_id": {
+    "$oid": "681249735e54d598f147443b"
+  },
+  "filename": "2018-06-06-104.md",
+  "name": "clowns",
+  "episode_number": "104",
+  "episode_title": "Sneak Preview",
+  "fear_entity": "The Stranger"
+},
+{
+  "_id": {
+    "$oid": "681249735e54d598f147445c"
+  },
+  "name": "cannibalism",
+  "filename": "2018-06-13-105.md",
+  "episode_number": "105",
+  "episode_title": "Total War",
+  "fear_entity": "The Slaughter"
+},
+{
+  "_id": {
+    "$oid": "681249745e54d598f14744a3"
+  },
+  "filename": "2018-06-27-107.md",
+  "name": "grief",
+  "episode_number": "107",
+  "episode_title": "Third Degree",
+  "fear_entity": "The Desolation"
+},
+{
+  "_id": {
+    "$oid": "681249745e54d598f1474522"
+  },
+  "filename": "2018-07-11-110.md",
+  "name": "spiders",
+  "episode_number": "110",
+  "episode_title": "Creature Feature",
+  "fear_entity": "The Web"
+},
+{
+  "_id": {
+    "$oid": "681249745e54d598f1474573"
+  },
+  "name": "blood",
+  "filename": "2018-08-01-112.md",
+  "episode_number": "112",
+  "episode_title": "Thrill of the Chase",
+  "fear_entity": "The Hunt"
+},
+{
+  "_id": {
+    "$oid": "681249745e54d598f1474594"
+  },
+  "filename": "2018-08-08-113.md",
+  "name": "medical",
+  "episode_number": "113",
+  "episode_title": "Breathing Room",
+  "fear_entity": "The End"
+},
+{
+  "_id": {
+    "$oid": "681249745e54d598f1474595"
+  },
+  "filename": "2018-08-08-113.md",
+  "name": "suffocation",
+  "episode_number": "113",
+  "episode_title": "Breathing Room",
+  "fear_entity": "The End"
+},
+{
+  "_id": {
+    "$oid": "681249745e54d598f14745f4"
+  },
+  "name": "cannibalism",
+  "filename": "2018-08-22-115.md",
+  "episode_number": "115",
+  "episode_title": "Taking Stock",
+  "fear_entity": "The Flesh"
+},
+{
+  "_id": {
+    "$oid": "681249745e54d598f147468c"
+  },
+  "filename": "2018-09-26-120.md",
+  "name": "police",
+  "episode_number": "120",
+  "episode_title": "Eye Contact",
+  "fear_entity": "The Eye"
+},
+{
+  "_id": {
+    "$oid": "681249755e54d598f14746fa"
+  },
+  "filename": "2019-01-23-123.md",
+  "name": "spiders",
+  "episode_number": "123",
+  "episode_title": "Web Development",
+  "fear_entity": "The Web"
+},
+{
+  "_id": {
+    "$oid": "681249755e54d598f1474729"
+  },
+  "filename": "2019-01-30-124.md",
+  "name": "grief",
+  "episode_number": "124",
+  "episode_title": "Left Hanging",
+  "fear_entity": "The Vast"
+},
+{
+  "_id": {
+    "$oid": "681249755e54d598f14747e3"
+  },
+  "name": "drowning",
+  "filename": "2019-03-07-129.md",
+  "episode_number": "129",
+  "episode_title": "Submerged",
+  "fear_entity": "The Buried"
+},
+{
+  "_id": {
+    "$oid": "681249755e54d598f1474863"
+  },
+  "filename": "2019-03-28-132.md",
+  "name": "claustrophobia",
+  "episode_number": "132",
+  "episode_title": "Entombed",
+  "fear_entity": "The Buried"
+},
+{
+  "_id": {
+    "$oid": "681249755e54d598f1474864"
+  },
+  "filename": "2019-03-28-132.md",
+  "name": "suffocation",
+  "episode_number": "132",
+  "episode_title": "Entombed",
+  "fear_entity": "The Buried"
+},
+{
+  "_id": {
+    "$oid": "681249755e54d598f14748c5"
+  },
+  "filename": "2019-04-25-136.md",
+  "name": "puppets",
+  "episode_number": "136",
+  "episode_title": "The Puppeteer",
+  "fear_entity": "The Web"
+},
+{
+  "_id": {
+    "$oid": "681249765e54d598f1474945"
+  },
+  "filename": "2019-06-27-142.md",
+  "name": "claustrophobia",
+  "episode_number": "142",
+  "episode_title": "Scrutiny",
+  "fear_entity": "The Buried"
+},
+{
+  "_id": {
+    "$oid": "681249765e54d598f1474a3e"
+  },
+  "filename": "2019-09-05-152.md",
+  "name": "churches",
+  "episode_number": "152",
+  "episode_title": "A Gravedigger's Envy",
+  "fear_entity": "The Buried"
+},
+{
+  "_id": {
+    "$oid": "681249765e54d598f1474a3f"
+  },
+  "name": "graveyards",
+  "filename": "2019-09-05-152.md",
+  "episode_number": "152",
+  "episode_title": "A Gravedigger's Envy",
+  "fear_entity": "The Buried"
+},
+{
+  "_id": {
+    "$oid": "681249765e54d598f1474a40"
+  },
+  "name": "claustrophobia",
+  "filename": "2019-09-05-152.md",
+  "episode_number": "152",
+  "episode_title": "A Gravedigger's Envy",
+  "fear_entity": "The Buried"
+},
+{
+  "_id": {
+    "$oid": "681249765e54d598f1474a5d"
+  },
+  "name": "animal-harm",
+  "filename": "2019-09-12-153.md",
+  "episode_number": "153",
+  "episode_title": "Love Bombing",
+  "fear_entity": "The Corruption"
+},
+{
+  "_id": {
+    "$oid": "681249765e54d598f1474a9d"
+  },
+  "filename": "2019-10-03-156.md",
+  "name": "starvation",
+  "episode_number": "156",
+  "episode_title": "Reflection",
+  "fear_entity": "The Extinction"
+},
+{
+  "_id": {
+    "$oid": "681249765e54d598f1474a9e"
+  },
+  "name": "apocalypse",
+  "filename": "2019-10-03-156.md",
+  "episode_number": "156",
+  "episode_title": "Reflection",
+  "fear_entity": "The Extinction"
+},
+{
+  "_id": {
+    "$oid": "681249765e54d598f1474a9f"
+  },
+  "filename": "2019-10-03-156.md",
+  "name": "despair",
+  "episode_number": "156",
+  "episode_title": "Reflection",
+  "fear_entity": "The Extinction"
+},
+{
+  "_id": {
+    "$oid": "681249765e54d598f1474aba"
+  },
+  "name": "buried-alive",
+  "filename": "2019-10-10-157.md",
+  "episode_number": "157",
+  "episode_title": "Rotten Core",
+  "fear_entity": "The Corruption"
+},
+{
+  "_id": {
+    "$oid": "681249765e54d598f1474abb"
+  },
+  "name": "pandemic",
+  "filename": "2019-10-10-157.md",
+  "episode_number": "157",
+  "episode_title": "Rotten Core",
+  "fear_entity": "The Corruption"
+},
+{
+  "_id": {
+    "$oid": "681249775e54d598f1474b70"
+  },
+  "name": "plague",
+  "filename": "2020-04-23-164.md",
+  "episode_number": "164",
+  "episode_title": "The Sick Village",
+  "fear_entity": "The Corruption"
+},
+{
+  "_id": {
+    "$oid": "681249775e54d598f1474b98"
+  },
+  "name": "claustrophobia",
+  "filename": "2020-05-07-166.md",
+  "episode_number": "166",
+  "episode_title": "The Worms",
+  "fear_entity": "The Buried"
+},
+{
+  "_id": {
+    "$oid": "681249775e54d598f1474bcb"
+  },
+  "filename": "2020-05-21-168.md",
+  "name": "medical",
+  "episode_number": "168",
+  "episode_title": "Roots",
+  "fear_entity": "The End"
+},
+{
+  "_id": {
+    "$oid": "681249775e54d598f1474d74"
+  },
+  "filename": "2020-11-05-186.md",
+  "name": "isolation",
+  "episode_number": "186",
+  "episode_title": "Quiet",
+  "fear_entity": "The Lonely"
+},
+{
+  "_id": {
+    "$oid": "681249785e54d598f1474dae"
+  },
+  "name": "scopophobia",
+  "filename": "2020-11-19-188.md",
+  "episode_number": "188",
+  "episode_title": "Centre of Attention",
+  "fear_entity": "The Eye"
+},
+{
+  "_id": {
+    "$oid": "681249785e54d598f1474dee"
+  },
+  "filename": "2021-01-21-191.md",
+  "name": "scopophobia",
+  "episode_number": "191",
+  "episode_title": "What We Lose",
+  "fear_entity": "The Eye"
+},
+{
+  "_id": {
+    "$oid": "681249785e54d598f1474def"
+  },
+  "name": "cults",
+  "filename": "2021-01-21-191.md",
+  "episode_number": "191",
+  "episode_title": "What We Lose",
+  "fear_entity": "The Eye"
+},
+{
+  "_id": {
+    "$oid": "681249785e54d598f1474e2f"
+  },
+  "filename": "2021-02-04-193.md",
+  "name": "scopophobia",
+  "episode_number": "193",
+  "episode_title": "A Stern Look",
+  "fear_entity": "The Eye"
+},
+{
+  "_id": {
+    "$oid": "681249785e54d598f1474e4a"
+  },
+  "filename": "2021-02-11-194.md",
+  "name": "scopophobia",
+  "episode_number": "194",
+  "episode_title": "Parting",
+  "fear_entity": "The Eye"
+},
+{
+  "_id": {
+    "$oid": "681249785e54d598f1474e69"
+  },
+  "filename": "2021-02-18-195.md",
+  "name": "scopophobia",
+  "episode_number": "195",
+  "episode_title": "Adrift",
+  "fear_entity": "The Eye"
+},
+{
+  "_id": {
+    "$oid": "681249785e54d598f1474e87"
+  },
+  "name": "paranoia",
+  "filename": "2021-02-25-196.md",
+  "episode_number": "196",
+  "episode_title": "This Old House",
+  "fear_entity": "The Web"
+}]
