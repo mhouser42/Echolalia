@@ -29,6 +29,7 @@ class ProxyImgClient(BaseImgClient):
 
         payload = {
             "model": self.img_config.model,
+            "sd_model_checkpoint": self.img_config.sd_model_checkpoint,
             "prompt": full_prompt,
             "negative_prompt": negative_prompt or "",
             "steps": overrides.get("steps", self.img_config.steps),

@@ -36,6 +36,7 @@ class ImgConfig:
     proxy_key_name: Optional[str] = None
 
     model: str = ""
+    sd_model_checkpoint: str = ""
     width: int = 768
     height: int = 1024
     steps: int = 20
@@ -43,8 +44,7 @@ class ImgConfig:
     sampler_name: Optional[str] = None
     batch_size: int = 1
 
-    base_img_prompt: str=''
-
+    base_img_prompt: str = ""
     additional_params: Dict[str, Any] = field(default_factory=dict)
 
 

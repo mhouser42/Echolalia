@@ -1174,7 +1174,7 @@ class NarratorBot(commands.Bot):
             await queue.put("The ritual faltered as the target could not be found.")
             return
 
-        chat_history = await self.langgraph_handler.get_chat_history(str(channel.id), 50)
+        chat_history = await self.langgraph_handler.get_chat_history(str(channel.id), 20)
 
         feeding_context = {
             "entity": entity,

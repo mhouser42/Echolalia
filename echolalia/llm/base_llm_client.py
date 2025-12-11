@@ -297,35 +297,44 @@ class BaseLLMClient(ABC):
     async def _build_system_prompt(self, narrative_context: Dict[str, Any], channel_id: str,
                                    ligotti_content: str, active_user_data: Optional[Dict[str, Any]],
                                    chat_history: Optional[List[Dict[str, Any]]], user_input: str) -> str:
-        """Build the complete system prompt."""
+        """Build the complete system prompt.
+
+        Chat history is surfaced early so the model grounds its response in the most recent conversation.
+        """
         setting = (
             narrative_context
             .get("channel_settings", {})
             .get(channel_id, "A mysterious, dimly lit room")
         )
 
-        system_prompt = (
-                self._base_system_prompt.format(
-                    max_response_length=self.max_response_length,
-                    setting=setting
-                )
-                + "\nActive participants:"
+        system_prompt = self._base_system_prompt.format(
+            max_response_length=self.max_response_length,
+            setting=setting
         )
 
+        history_prompt = self._add_chat_history_prompt(chat_history)
+        if history_prompt:
+            system_prompt += (
+                "\n\nThe following recent conversation in this channel is your primary context. "
+                "Your response should stay consistent with it."
+            )
+            system_prompt += history_prompt
+
+        system_prompt += "\nActive participants:"
         system_prompt += self._add_active_users_prompt(narrative_context)
         system_prompt += self._add_mentioned_users_prompt(narrative_context)
         system_prompt += await self._add_style_inspiration_prompt(
-            active_user_data, ligotti_content
+            active_user_data,
+            ligotti_content
         )
-        system_prompt += self._add_chat_history_prompt(chat_history)
 
         return (
-                system_prompt
-                + "\n\nUSER MESSAGE TO RESPOND TO: " + user_input
-                + "\n\nCRITICAL INSTRUCTIONS:"
-                  "\n2. Acknowledge and directly respond to the user's message."
-                  "\n3. Describe fear entities via vivid imagery—no proper names."
-                  "\n4. Use puppetry voice as instructed above if in Ligotti mode."
+            system_prompt
+            + "\n\nUSER MESSAGE TO RESPOND TO: " + user_input
+            + "\n\nCRITICAL INSTRUCTIONS:"
+              "\n2. Acknowledge and directly respond to the user's message."
+              "\n3. Describe fear entities via vivid imagery—no proper names."
+              "\n4. Use puppetry voice as instructed above if in Ligotti mode."
         )
 
 
